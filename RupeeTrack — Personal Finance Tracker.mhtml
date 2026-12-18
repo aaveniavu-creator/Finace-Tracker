@@ -1,0 +1,1233 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///C:/Users/achal/Downloads/rupeetrack_personal_finance_tracker%20(1).html
+Subject: =?utf-8?Q?RupeeTrack=20=E2=80=94=20Personal=20Finance=20Tracker?=
+Date: Fri, 18 Dec 2026 10:19:18 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--7DTXYK22IgDa7feAHb9tLWG9QbMERHuTPbvBCWpgxJ----"
+
+
+------MultipartBoundary--7DTXYK22IgDa7feAHb9tLWG9QbMERHuTPbvBCWpgxJ----
+Content-Type: text/html
+Content-ID: <frame-AA4031028DB84E47C124631F37D94864@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/Users/achal/Downloads/rupeetrack_personal_finance_tracker%20(1).html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-d15026fe-b12b-4e41-9cb1-30a1e81688c6@mhtml.blink" />
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>RupeeTrack =E2=80=94 Personal Finance Tracker</title>
+ =20
+</head>
+<body>
+  <div id=3D"toast" class=3D"toast" role=3D"status" aria-live=3D"polite"></=
+div>
+
+  <div class=3D"app-shell">
+    <!-- HEADER -->
+    <header class=3D"header">
+      <div class=3D"header-top">
+        <div class=3D"brand">
+          <div class=3D"brand-icon">=E2=82=B9</div>
+          <div>
+            <h1>RupeeTrack</h1>
+            <p>Personal Finance Tracker</p>
+          </div>
+        </div>
+        <div style=3D"display:flex; gap:6px;">
+          <button id=3D"uploadCsvBtn" class=3D"btn btn-outline btn-sm" titl=
+e=3D"Upload CSV file">
+            =F0=9F=93=A4 Upload CSV
+          </button>
+          <input type=3D"file" id=3D"csvFileInput" accept=3D".csv,text/csv"=
+ style=3D"display:none;">
+        </div>
+      </div>
+
+      <div class=3D"header-controls">
+        <select id=3D"monthSelector" class=3D"select-control" aria-label=3D=
+"Select Month"><option value=3D"2026-11" selected=3D"">November 2026</optio=
+n><option value=3D"2026-10">October 2026</option><option value=3D"2026-09">=
+September 2026</option></select>
+        <button id=3D"resetDataBtn" class=3D"btn btn-outline btn-sm" title=
+=3D"Reset to sample data">
+          =E2=86=BA Reset
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class=3D"content">
+      <!-- 1. HOME TAB -->
+      <section id=3D"tab-home" class=3D"tab-panel active">
+        <div class=3D"kpi-grid">
+          <div class=3D"kpi-card">
+            <div class=3D"kpi-label">Income</div>
+            <div id=3D"kpiIncome" class=3D"kpi-value income">=E2=82=B935,00=
+0</div>
+            <div class=3D"kpi-hint">Excludes transfers</div>
+          </div>
+          <div class=3D"kpi-card">
+            <div class=3D"kpi-label">Spent</div>
+            <div id=3D"kpiSpent" class=3D"kpi-value expense">=E2=82=B922,03=
+9</div>
+            <div class=3D"kpi-hint">Total expenses</div>
+          </div>
+          <div class=3D"kpi-card">
+            <div class=3D"kpi-label">Saved</div>
+            <div id=3D"kpiSaved" class=3D"kpi-value saved-pos">=E2=82=B912,=
+961</div>
+            <div class=3D"kpi-hint">Income =E2=88=92 Spent</div>
+          </div>
+          <div class=3D"kpi-card">
+            <div class=3D"kpi-label">Savings Rate</div>
+            <div id=3D"kpiRate" class=3D"kpi-value">37.0%</div>
+            <div class=3D"kpi-hint">Target: 20%+</div>
+          </div>
+        </div>
+
+        <div class=3D"insight-banner">
+          <div class=3D"insight-icon">=F0=9F=92=A1</div>
+          <div id=3D"homeInsight" class=3D"insight-text">Rent was your bigg=
+est expense at =E2=82=B912,000 (54% of spending). Your savings rate is 37.0=
+%.</div>
+        </div>
+
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Recent Transactions</span>
+            <span id=3D"homeTxCount" class=3D"card-subtitle">11 total</span=
+>
+          </div>
+          <div id=3D"homeRecentList" style=3D"display:flex; flex-direction:=
+column; gap:8px;">
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Petrol &amp; Metro</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Transport</span>
+              <span>UPI</span>
+              <span>=C2=B7 26 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B91,200</div>
+           =20
+          </div>
+        </div>
+     =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Zomato Pizza</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Food &amp; Dining</span>
+              <span>UPI</span>
+              <span>=C2=B7 22 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9720</div>
+           =20
+          </div>
+        </div>
+     =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Amazon Book Order</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Shopping</span>
+              <span>Card</span>
+              <span>=C2=B7 18 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9650</div>
+           =20
+          </div>
+        </div>
+     =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Netflix Subscription</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Subscriptions</span>
+              <span>Card</span>
+              <span>=C2=B7 15 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9199</div>
+           =20
+          </div>
+        </div>
+     =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Uber Ride</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Transport</span>
+              <span>UPI</span>
+              <span>=C2=B7 13 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9680</div>
+           =20
+          </div>
+        </div>
+      </div>
+        </div>
+      </section>
+
+      <!-- 2. TRANSACTIONS TAB -->
+      <section id=3D"tab-transactions" class=3D"tab-panel">
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Add Transaction</span>
+            <span class=3D"card-subtitle">Auto-suggests category</span>
+          </div>
+          <form id=3D"addTxForm" class=3D"form-grid">
+            <div class=3D"form-group">
+              <label for=3D"txDate">Date</label>
+              <input id=3D"txDate" class=3D"input" type=3D"date" required=
+=3D"">
+            </div>
+            <div class=3D"form-group">
+              <label for=3D"txAmount">Amount (=E2=82=B9)</label>
+              <input id=3D"txAmount" class=3D"input" type=3D"number" min=3D=
+"1" step=3D"any" placeholder=3D"e.g. 350" required=3D"">
+            </div>
+            <div class=3D"form-group full">
+              <label for=3D"txDesc">Description</label>
+              <input id=3D"txDesc" class=3D"input" type=3D"text" placeholde=
+r=3D"e.g. Swiggy dinner, Uber ride, Salary" required=3D"">
+              <div id=3D"autoSuggestHint" class=3D"auto-hint"></div>
+            </div>
+            <div class=3D"form-group">
+              <label for=3D"txType">Type</label>
+              <select id=3D"txType" class=3D"select">
+                <option value=3D"Expense">Expense</option>
+                <option value=3D"Income">Income</option>
+                <option value=3D"Transfer">Transfer</option>
+              </select>
+            </div>
+            <div class=3D"form-group">
+              <label for=3D"txCategory">Category</label>
+              <select id=3D"txCategory" class=3D"select">
+                <option value=3D"Food &amp; Dining">Food &amp; Dining</opti=
+on>
+                <option value=3D"Groceries">Groceries</option>
+                <option value=3D"Transport">Transport</option>
+                <option value=3D"Rent">Rent</option>
+                <option value=3D"Utilities">Utilities</option>
+                <option value=3D"Shopping">Shopping</option>
+                <option value=3D"Subscriptions">Subscriptions</option>
+                <option value=3D"Salary">Salary</option>
+                <option value=3D"Transfer">Transfer</option>
+                <option value=3D"Other">Other</option>
+              </select>
+            </div>
+            <div class=3D"form-group full">
+              <label for=3D"txPayment">Payment Method</label>
+              <select id=3D"txPayment" class=3D"select">
+                <option value=3D"UPI">UPI</option>
+                <option value=3D"Card">Card</option>
+                <option value=3D"Cash">Cash</option>
+                <option value=3D"Bank Transfer">Bank Transfer</option>
+              </select>
+            </div>
+            <div class=3D"form-group full">
+              <button type=3D"submit" class=3D"btn btn-primary" style=3D"wi=
+dth:100%; padding:10px;">
+                + Add Transaction
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Transactions</span>
+            <span id=3D"txFilteredCount" class=3D"card-subtitle">11 shown</=
+span>
+          </div>
+          <div class=3D"filter-bar" style=3D"margin-bottom:12px;">
+            <input id=3D"txSearch" class=3D"input" type=3D"search" placehol=
+der=3D"Search description, method...">
+            <select id=3D"txFilterCat" class=3D"select"><option value=3D"Al=
+l">All categories</option><option value=3D"Food &amp; Dining">Food &amp; Di=
+ning</option><option value=3D"Groceries">Groceries</option><option value=3D=
+"Rent">Rent</option><option value=3D"Salary">Salary</option><option value=
+=3D"Shopping">Shopping</option><option value=3D"Subscriptions">Subscription=
+s</option><option value=3D"Transfer">Transfer</option><option value=3D"Tran=
+sport">Transport</option><option value=3D"Utilities">Utilities</option></se=
+lect>
+          </div>
+          <div id=3D"txListContainer" style=3D"display:flex; flex-direction=
+:column; gap:14px;">
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>26 Nov 2026</span>
+              <span>Spent =E2=82=B91,200</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Petrol &amp; Metro</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Transport</span>
+              <span>UPI</span>
+              <span>=C2=B7 26 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B91,200</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_ites439">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>22 Nov 2026</span>
+              <span>Spent =E2=82=B9720</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Zomato Pizza</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Food &amp; Dining</span>
+              <span>UPI</span>
+              <span>=C2=B7 22 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9720</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_7z8q538">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>18 Nov 2026</span>
+              <span>Spent =E2=82=B9650</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Amazon Book Order</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Shopping</span>
+              <span>Card</span>
+              <span>=C2=B7 18 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9650</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_1fmrj37">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>15 Nov 2026</span>
+              <span>Spent =E2=82=B9199</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Netflix Subscription</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Subscriptions</span>
+              <span>Card</span>
+              <span>=C2=B7 15 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9199</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_gto7t36">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>13 Nov 2026</span>
+              <span>Spent =E2=82=B9680</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Uber Ride</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Transport</span>
+              <span>UPI</span>
+              <span>=C2=B7 13 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9680</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_92i4p35">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>11 Nov 2026</span>
+              <span>Spent =E2=82=B9540</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Swiggy Order</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Food &amp; Dining</span>
+              <span>UPI</span>
+              <span>=C2=B7 11 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B9540</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_tm1i234">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>8 Nov 2026</span>
+              <span>Spent =E2=82=B91,950</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Electricity &amp; WiFi Bill</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Utilities</span>
+              <span>UPI</span>
+              <span>=C2=B7 8 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B91,950</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_3fbjy33">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>5 Nov 2026</span>
+              <span>Spent =E2=82=B94,100</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">DMart Groceries</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Groceries</span>
+              <span>UPI</span>
+              <span>=C2=B7 5 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B94,100</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_0fzom32">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>4 Nov 2026</span>
+              <span></span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Transfer to Savings Account</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-transfer">Transfer (excluded)</spa=
+n>
+              <span>Bank Transfer</span>
+              <span>=C2=B7 4 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount transfer">=E2=82=B97,000</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_ia92n31">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>2 Nov 2026</span>
+              <span>Spent =E2=82=B912,000</span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Room Rent</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Rent</span>
+              <span>Bank Transfer</span>
+              <span>=C2=B7 2 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount expense">=E2=88=92=E2=82=B912,000</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_y30uv30">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+       =20
+          <div class=3D"tx-date-group">
+            <div class=3D"tx-date-header">
+              <span>1 Nov 2026</span>
+              <span></span>
+            </div>
+           =20
+        <div class=3D"tx-item">
+          <div class=3D"tx-left">
+            <div class=3D"tx-desc">Monthly Salary</div>
+            <div class=3D"tx-meta">
+              <span class=3D"badge badge-neutral">Salary</span>
+              <span>Bank Transfer</span>
+              <span>=C2=B7 1 Nov 2026</span>
+            </div>
+          </div>
+          <div class=3D"tx-right">
+            <div class=3D"tx-amount income">+=E2=82=B935,000</div>
+            <button class=3D"btn btn-danger-ghost" data-delete-id=3D"tx_mxs=
+u4x3l_abq7n29">Delete</button>
+          </div>
+        </div>
+     =20
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- 3. BUDGETS TAB -->
+      <section id=3D"tab-budgets" class=3D"tab-panel">
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Monthly Budgets</span>
+            <span class=3D"card-subtitle">Saved automatically</span>
+          </div>
+          <p style=3D"font-size:12px; color:var(--text-muted); margin-botto=
+m:10px;">
+            Edit any monthly limit below. Status: &lt;70% Healthy =C2=B7 70=
+=E2=80=9390% Getting close =C2=B7 90=E2=80=93100% Almost at limit =C2=B7 &g=
+t;100% Over budget.
+          </p>
+          <div id=3D"budgetList">
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Food &amp; Dining</span>
+              <span class=3D"badge badge-healthy">Healthy (50%)</span>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B91,260</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Food &amp; Dining" value=3D"2500" aria-label=
+=3D"Budget for Food &amp; Dining">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-healthy" style=3D"width:50.4=
+%;"></div>
+            </div>
+          </div>
+       =20
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Groceries</span>
+              <span class=3D"badge badge-close">Getting close (82%)</span>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B94,100</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Groceries" value=3D"5000" aria-label=3D"Budget=
+ for Groceries">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-close" style=3D"width:82%;">=
+</div>
+            </div>
+          </div>
+       =20
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Other</span>
+              <span class=3D"badge badge-healthy">Healthy (0%)</span>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B90</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Other" value=3D"1000" aria-label=3D"Budget for=
+ Other">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-healthy" style=3D"width:0%;"=
+></div>
+            </div>
+          </div>
+       =20
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Rent</span>
+              <span class=3D"badge badge-limit">Almost at limit (100%)</spa=
+n>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B912,000</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Rent" value=3D"12000" aria-label=3D"Budget for=
+ Rent">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-limit" style=3D"width:100%;"=
+></div>
+            </div>
+          </div>
+       =20
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Shopping</span>
+              <span class=3D"badge badge-healthy">Healthy (16%)</span>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B9650</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Shopping" value=3D"4000" aria-label=3D"Budget =
+for Shopping">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-healthy" style=3D"width:16.2=
+5%;"></div>
+            </div>
+          </div>
+       =20
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Subscriptions</span>
+              <span class=3D"badge badge-healthy">Healthy (40%)</span>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B9199</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Subscriptions" value=3D"500" aria-label=3D"Bud=
+get for Subscriptions">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-healthy" style=3D"width:39.8=
+00000000000004%;"></div>
+            </div>
+          </div>
+       =20
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Transport</span>
+              <span class=3D"badge badge-close">Getting close (75%)</span>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B91,880</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Transport" value=3D"2500" aria-label=3D"Budget=
+ for Transport">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-close" style=3D"width:75.2%;=
+"></div>
+            </div>
+          </div>
+       =20
+          <div class=3D"budget-item">
+            <div class=3D"budget-top">
+              <span class=3D"budget-cat">Utilities</span>
+              <span class=3D"badge badge-close">Getting close (78%)</span>
+            </div>
+            <div class=3D"budget-mid">
+              <span>Spent <strong>=E2=82=B91,950</strong></span>
+              <div class=3D"budget-input-wrap">
+                <span>Limit =E2=82=B9</span>
+                <input type=3D"number" min=3D"0" step=3D"100" class=3D"budg=
+et-input" data-budget-cat=3D"Utilities" value=3D"2500" aria-label=3D"Budget=
+ for Utilities">
+              </div>
+            </div>
+            <div class=3D"progress-track">
+              <div class=3D"progress-fill fill-close" style=3D"width:78%;">=
+</div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- 4. INSIGHTS TAB -->
+      <section id=3D"tab-insights" class=3D"tab-panel">
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Spending by Category</span>
+            <span id=3D"insightsMonthLabel" class=3D"card-subtitle">Novembe=
+r 2026</span>
+          </div>
+          <div id=3D"categoryBarChart">
+            <div class=3D"bar-row">
+              <div class=3D"bar-label-row">
+                <span class=3D"bar-cat-name">Rent</span>
+                <span class=3D"bar-cat-val">=E2=82=B912,000 (54.4%)</span>
+              </div>
+              <div class=3D"bar-track">
+                <div class=3D"bar-fill" style=3D"width:100%;"></div>
+              </div>
+            </div>
+         =20
+            <div class=3D"bar-row">
+              <div class=3D"bar-label-row">
+                <span class=3D"bar-cat-name">Groceries</span>
+                <span class=3D"bar-cat-val">=E2=82=B94,100 (18.6%)</span>
+              </div>
+              <div class=3D"bar-track">
+                <div class=3D"bar-fill" style=3D"width:34.166666666666664%;=
+"></div>
+              </div>
+            </div>
+         =20
+            <div class=3D"bar-row">
+              <div class=3D"bar-label-row">
+                <span class=3D"bar-cat-name">Utilities</span>
+                <span class=3D"bar-cat-val">=E2=82=B91,950 (8.8%)</span>
+              </div>
+              <div class=3D"bar-track">
+                <div class=3D"bar-fill" style=3D"width:16.25%;"></div>
+              </div>
+            </div>
+         =20
+            <div class=3D"bar-row">
+              <div class=3D"bar-label-row">
+                <span class=3D"bar-cat-name">Transport</span>
+                <span class=3D"bar-cat-val">=E2=82=B91,880 (8.5%)</span>
+              </div>
+              <div class=3D"bar-track">
+                <div class=3D"bar-fill" style=3D"width:15.666666666666668%;=
+"></div>
+              </div>
+            </div>
+         =20
+            <div class=3D"bar-row">
+              <div class=3D"bar-label-row">
+                <span class=3D"bar-cat-name">Food &amp; Dining</span>
+                <span class=3D"bar-cat-val">=E2=82=B91,260 (5.7%)</span>
+              </div>
+              <div class=3D"bar-track">
+                <div class=3D"bar-fill" style=3D"width:10.5%;"></div>
+              </div>
+            </div>
+         =20
+            <div class=3D"bar-row">
+              <div class=3D"bar-label-row">
+                <span class=3D"bar-cat-name">Shopping</span>
+                <span class=3D"bar-cat-val">=E2=82=B9650 (2.9%)</span>
+              </div>
+              <div class=3D"bar-track">
+                <div class=3D"bar-fill" style=3D"width:5.416666666666667%;"=
+></div>
+              </div>
+            </div>
+         =20
+            <div class=3D"bar-row">
+              <div class=3D"bar-label-row">
+                <span class=3D"bar-cat-name">Subscriptions</span>
+                <span class=3D"bar-cat-val">=E2=82=B9199 (0.9%)</span>
+              </div>
+              <div class=3D"bar-track">
+                <div class=3D"bar-fill" style=3D"width:1.6583333333333332%;=
+"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Income vs Spent by Month</span>
+            <span class=3D"card-subtitle">All months</span>
+          </div>
+          <div class=3D"legend-row">
+            <span><span class=3D"legend-dot" style=3D"background:var(--inco=
+me);"></span>Income</span>
+            <span><span class=3D"legend-dot" style=3D"background:#334155;">=
+</span>Spent</span>
+          </div>
+          <div id=3D"monthlySvgChart" style=3D"width:100%; overflow-x:auto;=
+">
+          <svg viewBox=3D"0 0 320 190" width=3D"100%" height=3D"190" role=
+=3D"img" aria-label=3D"Income versus Spent by Month">
+            <line x1=3D"10" y1=3D"162" x2=3D"310" y2=3D"162" stroke=3D"#E2E=
+8F0" stroke-width=3D"1"></line>
+           =20
+            <rect x=3D"26.333333333333336" y=3D"20" width=3D"24" height=3D"=
+142" rx=3D"4" fill=3D"#059669"></rect>
+            <text x=3D"38.333333333333336" y=3D"16" text-anchor=3D"middle" =
+font-size=3D"9" fill=3D"#059669" font-weight=3D"600">35k</text>
+            <rect x=3D"56.333333333333336" y=3D"67.59840000000001" width=3D=
+"24" height=3D"94.40159999999999" rx=3D"4" fill=3D"#334155"></rect>
+            <text x=3D"68.33333333333334" y=3D"63.59840000000001" text-anch=
+or=3D"middle" font-size=3D"9" fill=3D"#334155" font-weight=3D"600">23k</tex=
+t>
+            <text x=3D"53.333333333333336" y=3D"180" text-anchor=3D"middle"=
+ font-size=3D"11" fill=3D"#64748B" font-weight=3D"600">Sep</text>
+         =20
+            <rect x=3D"133" y=3D"20" width=3D"24" height=3D"142" rx=3D"4" f=
+ill=3D"#059669"></rect>
+            <text x=3D"145" y=3D"16" text-anchor=3D"middle" font-size=3D"9"=
+ fill=3D"#059669" font-weight=3D"600">35k</text>
+            <rect x=3D"163" y=3D"34.573257142857145" width=3D"24" height=3D=
+"127.42674285714286" rx=3D"4" fill=3D"#334155"></rect>
+            <text x=3D"175" y=3D"30.573257142857145" text-anchor=3D"middle"=
+ font-size=3D"9" fill=3D"#334155" font-weight=3D"600">31k</text>
+            <text x=3D"160" y=3D"180" text-anchor=3D"middle" font-size=3D"1=
+1" fill=3D"#64748B" font-weight=3D"600">Oct</text>
+         =20
+            <rect x=3D"239.66666666666669" y=3D"20" width=3D"24" height=3D"=
+142" rx=3D"4" fill=3D"#059669"></rect>
+            <text x=3D"251.66666666666669" y=3D"16" text-anchor=3D"middle" =
+font-size=3D"9" fill=3D"#059669" font-weight=3D"600">35k</text>
+            <rect x=3D"269.6666666666667" y=3D"72.58462857142857" width=3D"=
+24" height=3D"89.41537142857143" rx=3D"4" fill=3D"#334155"></rect>
+            <text x=3D"281.6666666666667" y=3D"68.58462857142857" text-anch=
+or=3D"middle" font-size=3D"9" fill=3D"#334155" font-weight=3D"600">22k</tex=
+t>
+            <text x=3D"266.6666666666667" y=3D"180" text-anchor=3D"middle" =
+font-size=3D"11" fill=3D"#64748B" font-weight=3D"600">Nov</text>
+         =20
+          </svg>
+        </div>
+        </div>
+
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Key Insights</span>
+            <span class=3D"card-subtitle">Calculated from data</span>
+          </div>
+          <ul id=3D"insightsSentences" class=3D"insight-list"><li>Your top =
+spending category in November 2026 is Rent at =E2=82=B912,000 (54.4% of tot=
+al expenses).</li><li>Great job! Spending dropped by =E2=82=B99,369 (29.8%)=
+ compared to October 2026 (=E2=82=B931,408).</li><li>=E2=82=B97,000 in Tran=
+sfers was properly excluded from your Income and Expense totals so your sav=
+ings rate stays accurate.</li></ul>
+        </div>
+      </section>
+
+      <!-- 5. ASK AI TAB -->
+      <section id=3D"tab-askai" class=3D"tab-panel">
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Copy Summary for Any AI Chatbot</span>
+            <button id=3D"copySummaryBtn" class=3D"btn btn-primary btn-sm">=
+=F0=9F=93=8B Copy Summary</button>
+          </div>
+          <p style=3D"font-size:12px; color:var(--text-muted); margin-botto=
+m:10px;">
+            Paste this summary into ChatGPT, Gemini, or Claude to get perso=
+nalized budgeting ideas based on your real numbers.
+          </p>
+          <textarea id=3D"aiSummaryText" class=3D"ai-textarea" readonly=3D"=
+"></textarea>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class=3D"footer">
+        For learning only. Not financial advice.
+      </footer>
+    </main>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class=3D"bottom-nav" aria-label=3D"Primary Navigation">
+      <button class=3D"nav-btn active" data-tab=3D"home">
+        <span class=3D"nav-icon">=F0=9F=8F=A0</span>
+        <span>Home</span>
+      </button>
+      <button class=3D"nav-btn" data-tab=3D"transactions">
+        <span class=3D"nav-icon">=F0=9F=A7=BE</span>
+        <span>Txns</span>
+      </button>
+      <button class=3D"nav-btn" data-tab=3D"budgets">
+        <span class=3D"nav-icon">=F0=9F=8E=AF</span>
+        <span>Budgets</span>
+      </button>
+      <button class=3D"nav-btn" data-tab=3D"insights">
+        <span class=3D"nav-icon">=F0=9F=93=8A</span>
+        <span>Insights</span>
+      </button>
+      <button class=3D"nav-btn" data-tab=3D"askai">
+        <span class=3D"nav-icon">=E2=9C=A8</span>
+        <span>Ask AI</span>
+      </button>
+    </nav>
+  </div>
+
+ =20
+
+</body></html>
+------MultipartBoundary--7DTXYK22IgDa7feAHb9tLWG9QbMERHuTPbvBCWpgxJ----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-d15026fe-b12b-4e41-9cb1-30a1e81688c6@mhtml.blink
+
+@charset "utf-8";
+
+:root { --bg: #F6F7F4; --surface: #FFFFFF; --surface-alt: #F1F4F2; --border=
+: #E2E8F0; --text: #1E293B; --text-muted: #64748B; --accent: #0F766E; --acc=
+ent-soft: #CCFBF1; --accent-dark: #115E59; --income: #059669; --income-soft=
+: #D1FAE5; --warn: #D97706; --warn-soft: #FEF3C7; --orange: #EA580C; --oran=
+ge-soft: #FFEDD5; --danger: #DC2626; --danger-soft: #FEE2E2; --transfer: #6=
+4748B; --transfer-soft: #F1F5F9; --radius: 14px; --radius-sm: 10px; --shado=
+w: 0 1px 3px rgba(15, 23, 42, 0.05), 0 4px 12px rgba(15, 23, 42, 0.03); }
+
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, =
+Inter, Helvetica, Arial, sans-serif; background-color: var(--bg); color: va=
+r(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+
+.app-shell { max-width: 560px; margin: 0px auto; min-height: 100vh; display=
+: flex; flex-direction: column; background: var(--bg); position: relative; =
+padding-bottom: 84px; }
+
+@media (min-width: 640px) {
+  body { padding: 20px 12px; }
+  .app-shell { min-height: calc(-40px + 100vh); border-radius: 20px; border=
+: 1px solid var(--border); box-shadow: rgba(15, 23, 42, 0.06) 0px 10px 30px=
+; overflow: hidden; padding-bottom: 76px; }
+}
+
+.header { background: var(--surface); padding: 16px 18px 14px; border-botto=
+m: 1px solid var(--border); position: sticky; top: 0px; z-index: 20; }
+
+.header-top { display: flex; align-items: center; justify-content: space-be=
+tween; gap: 12px; margin-bottom: 12px; }
+
+.brand { display: flex; align-items: center; gap: 9px; }
+
+.brand-icon { width: 34px; height: 34px; border-radius: 10px; background: v=
+ar(--accent); color: rgb(255, 255, 255); display: grid; place-items: center=
+; font-weight: 700; font-size: 18px; flex-shrink: 0; }
+
+.brand h1 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; col=
+or: var(--text); }
+
+.brand p { font-size: 11px; color: var(--text-muted); margin-top: -2px; }
+
+.header-controls { display: flex; align-items: center; gap: 8px; flex-wrap:=
+ wrap; }
+
+.select-control { flex: 1 1 0%; min-width: 140px; padding: 8px 12px; border=
+-radius: var(--radius-sm); border: 1px solid var(--border); background: var=
+(--surface-alt); color: var(--text); font-size: 13px; font-weight: 600; cur=
+sor: pointer; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; =
+gap: 6px; padding: 8px 13px; border-radius: var(--radius-sm); border: 1px s=
+olid transparent; font-size: 13px; font-weight: 600; cursor: pointer; trans=
+ition: 0.15s; white-space: nowrap; }
+
+.btn-primary { background: var(--accent); color: rgb(255, 255, 255); }
+
+.btn-primary:hover { background: var(--accent-dark); }
+
+.btn-outline { background: var(--surface); border-color: var(--border); col=
+or: var(--text); }
+
+.btn-outline:hover { background: var(--surface-alt); }
+
+.btn-danger-ghost { background: none; color: var(--danger); padding: 4px 8p=
+x; font-size: 12px; }
+
+.btn-danger-ghost:hover { background: var(--danger-soft); }
+
+.btn-sm { padding: 6px 10px; font-size: 12px; }
+
+.content { padding: 16px; flex: 1 1 0%; display: flex; flex-direction: colu=
+mn; gap: 14px; }
+
+.tab-panel { display: none; flex-direction: column; gap: 14px; animation: 0=
+.2s ease 0s 1 normal none running fadeIn; }
+
+.tab-panel.active { display: flex; }
+
+@keyframes fadeIn {=20
+  0% { opacity: 0; transform: translateY(4px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+.card { background: var(--surface); border: 1px solid var(--border); border=
+-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+
+.card-title { font-size: 14px; font-weight: 700; color: var(--text); margin=
+-bottom: 10px; display: flex; align-items: center; justify-content: space-b=
+etween; gap: 8px; }
+
+.card-subtitle { font-size: 12px; color: var(--text-muted); font-weight: 50=
+0; }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px=
+; }
+
+.kpi-card { background: var(--surface); border: 1px solid var(--border); bo=
+rder-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); }
+
+.kpi-label { font-size: 12px; color: var(--text-muted); font-weight: 600; m=
+argin-bottom: 4px; }
+
+.kpi-value { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; co=
+lor: var(--text); }
+
+.kpi-value.income { color: var(--income); }
+
+.kpi-value.expense { color: var(--text); }
+
+.kpi-value.saved-pos { color: var(--accent); }
+
+.kpi-value.saved-neg { color: var(--danger); }
+
+.kpi-hint { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+.insight-banner { background: linear-gradient(135deg, rgb(240, 253, 250) 0%=
+, rgb(255, 255, 255) 100%); border: 1px solid rgb(153, 246, 228); border-ra=
+dius: var(--radius); padding: 14px 16px; display: flex; gap: 10px; align-it=
+ems: flex-start; }
+
+.insight-icon { font-size: 18px; line-height: 1.2; flex-shrink: 0; }
+
+.insight-text { font-size: 13px; color: rgb(19, 78, 74); line-height: 1.5; =
+}
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.form-group { display: flex; flex-direction: column; gap: 4px; }
+
+.form-group.full { grid-column: 1 / -1; }
+
+.form-group label { font-size: 11px; font-weight: 600; color: var(--text-mu=
+ted); text-transform: uppercase; letter-spacing: 0.03em; }
+
+.input, .select { width: 100%; padding: 9px 11px; border-radius: var(--radi=
+us-sm); border: 1px solid var(--border); background: var(--surface); color:=
+ var(--text); font-size: 14px; outline: none; transition: border-color 0.15=
+s; }
+
+.input:focus, .select:focus { border-color: var(--accent); }
+
+.auto-hint { font-size: 11px; color: var(--accent); font-weight: 600; min-h=
+eight: 15px; }
+
+.filter-bar { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.filter-bar .input { flex: 2 1 0%; min-width: 160px; }
+
+.filter-bar .select { flex: 1 1 0%; min-width: 130px; }
+
+.tx-date-group { display: flex; flex-direction: column; gap: 8px; }
+
+.tx-date-header { font-size: 12px; font-weight: 700; color: var(--text-mute=
+d); padding: 4px 2px 2px; display: flex; justify-content: space-between; }
+
+.tx-item { background: var(--surface); border: 1px solid var(--border); bor=
+der-radius: var(--radius-sm); padding: 12px; display: flex; align-items: ce=
+nter; justify-content: space-between; gap: 10px; }
+
+.tx-left { display: flex; flex-direction: column; gap: 4px; min-width: 0px;=
+ }
+
+.tx-desc { font-size: 14px; font-weight: 600; color: var(--text); white-spa=
+ce: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.tx-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; f=
+ont-size: 11px; color: var(--text-muted); }
+
+.badge { display: inline-flex; align-items: center; padding: 2px 8px; borde=
+r-radius: 999px; font-size: 11px; font-weight: 600; }
+
+.badge-neutral { background: var(--surface-alt); color: var(--text-muted); =
+}
+
+.badge-transfer { background: var(--transfer-soft); color: var(--transfer);=
+ }
+
+.badge-healthy { background: var(--income-soft); color: var(--income); }
+
+.badge-close { background: var(--warn-soft); color: var(--warn); }
+
+.badge-limit { background: var(--orange-soft); color: var(--orange); }
+
+.badge-over { background: var(--danger-soft); color: var(--danger); }
+
+.tx-right { display: flex; flex-direction: column; align-items: flex-end; g=
+ap: 4px; flex-shrink: 0; }
+
+.tx-amount { font-size: 14px; font-weight: 700; }
+
+.tx-amount.income { color: var(--income); }
+
+.tx-amount.expense { color: var(--text); }
+
+.tx-amount.transfer { color: var(--transfer); }
+
+.budget-item { padding: 12px 0px; border-bottom: 1px solid var(--border); }
+
+.budget-item:last-child { border-bottom-width: medium; border-bottom-style:=
+ none; border-bottom-color: currentcolor; padding-bottom: 0px; }
+
+.budget-top { display: flex; align-items: center; justify-content: space-be=
+tween; gap: 8px; margin-bottom: 6px; }
+
+.budget-cat { font-size: 14px; font-weight: 700; }
+
+.budget-mid { display: flex; align-items: center; justify-content: space-be=
+tween; gap: 10px; font-size: 12px; color: var(--text-muted); margin-bottom:=
+ 7px; }
+
+.budget-input-wrap { display: flex; align-items: center; gap: 4px; }
+
+.budget-input { width: 90px; padding: 4px 8px; border: 1px solid var(--bord=
+er); border-radius: 8px; font-size: 12px; font-weight: 600; text-align: rig=
+ht; color: var(--text); }
+
+.progress-track { width: 100%; height: 8px; background: var(--surface-alt);=
+ border-radius: 999px; overflow: hidden; }
+
+.progress-fill { height: 100%; border-radius: 999px; transition: width 0.3s=
+; }
+
+.fill-healthy { background: var(--accent); }
+
+.fill-close { background: var(--warn); }
+
+.fill-limit { background: var(--orange); }
+
+.fill-over { background: var(--danger); }
+
+.bar-row { margin-bottom: 12px; }
+
+.bar-row:last-child { margin-bottom: 0px; }
+
+.bar-label-row { display: flex; justify-content: space-between; font-size: =
+12px; margin-bottom: 4px; }
+
+.bar-cat-name { font-weight: 600; color: var(--text); }
+
+.bar-cat-val { color: var(--text-muted); font-weight: 600; }
+
+.bar-track { width: 100%; height: 10px; background: var(--surface-alt); bor=
+der-radius: 999px; overflow: hidden; }
+
+.bar-fill { height: 100%; background: var(--accent); border-radius: 999px; =
+}
+
+.insight-list { list-style: none; display: flex; flex-direction: column; ga=
+p: 10px; }
+
+.insight-list li { font-size: 13px; padding: 10px 12px; background: var(--s=
+urface-alt); border-radius: var(--radius-sm); border-left: 3px solid var(--=
+accent); color: var(--text); }
+
+.ai-textarea { width: 100%; min-height: 280px; padding: 12px; border-radius=
+: var(--radius-sm); border: 1px solid var(--border); background: rgb(248, 2=
+50, 252); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consola=
+s, monospace; font-size: 12px; line-height: 1.55; color: var(--text); resiz=
+e: vertical; }
+
+.toast { position: fixed; top: 16px; left: 50%; transform: translateX(-50%)=
+ translateY(-80px); background: rgb(15, 23, 42); color: rgb(255, 255, 255);=
+ padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 600=
+; z-index: 100; transition: transform 0.25s; box-shadow: rgba(0, 0, 0, 0.15=
+) 0px 6px 20px; }
+
+.toast.show { transform: translateX(-50%) translateY(0px); }
+
+.footer { text-align: center; font-size: 12px; color: var(--text-muted); pa=
+dding: 14px 16px 6px; margin-top: auto; }
+
+.bottom-nav { position: fixed; bottom: 0px; left: 50%; transform: translate=
+X(-50%); width: 100%; max-width: 560px; background: var(--surface); border-=
+top: 1px solid var(--border); display: grid; grid-template-columns: repeat(=
+5, 1fr); padding: 6px 4px env(safe-area-inset-bottom, 6px); z-index: 30; }
+
+@media (min-width: 640px) {
+  .bottom-nav { position: absolute; bottom: 0px; left: 0px; transform: none=
+; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
+}
+
+.nav-btn { background: none; border-width: medium; border-style: none; bord=
+er-color: currentcolor; border-image: none; display: flex; flex-direction: =
+column; align-items: center; gap: 2px; padding: 6px 2px; font-size: 11px; f=
+ont-weight: 600; color: var(--text-muted); cursor: pointer; border-radius: =
+10px; }
+
+.nav-btn .nav-icon { font-size: 18px; line-height: 1; }
+
+.nav-btn.active { color: var(--accent); background: rgb(240, 253, 250); }
+
+.empty-state { text-align: center; padding: 24px 12px; color: var(--text-mu=
+ted); font-size: 13px; }
+
+.legend-row { display: flex; gap: 14px; font-size: 12px; color: var(--text-=
+muted); margin-bottom: 8px; }
+
+.legend-dot { display: inline-block; width: 10px; height: 10px; border-radi=
+us: 3px; margin-right: 5px; }
+------MultipartBoundary--7DTXYK22IgDa7feAHb9tLWG9QbMERHuTPbvBCWpgxJ------
